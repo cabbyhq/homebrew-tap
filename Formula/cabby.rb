@@ -5,23 +5,23 @@ class Cabby < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/cabbyhq/cabby-releases/releases/download/v1.1.0/cabby-1.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "6ff20e8e307ecb5538dff959dc1864614cfabf9289e8622a3c16eff170e90690"
+      url "https://github.com/cabbyhq/cabby-releases/releases/download/v1.2.0/cabby-1.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8ea91538ba07a2b16b74933c3ec5412318b0997538142471d474d0af7734e069"
     end
     on_intel do
-      url "https://github.com/cabbyhq/cabby-releases/releases/download/v1.1.0/cabby-1.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "7c9fec56b071f11ac4e9b453810d9ef33c1bb332e6e1c96e0ec7e51dc897609d"
+      url "https://github.com/cabbyhq/cabby-releases/releases/download/v1.2.0/cabby-1.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "38817c51f8209430fbe730601296ded3509da397f700477b46a3dd45d2af4edb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/cabbyhq/cabby-releases/releases/download/v1.1.0/cabby-1.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f1bc7d78b10e7bd11cb1e5074145044cd4dc3973d0eb38e5f1c41c7226737a61"
+      url "https://github.com/cabbyhq/cabby-releases/releases/download/v1.2.0/cabby-1.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "63fd5cf735e32a7e99ee8ef47d5337b0948c68448612b94e1dee2f001ac17a95"
     end
     on_intel do
-      url "https://github.com/cabbyhq/cabby-releases/releases/download/v1.1.0/cabby-1.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "58c66a57019975845fd931490a3651d3ace5956fc372b28d06bf0f692c23322c"
+      url "https://github.com/cabbyhq/cabby-releases/releases/download/v1.2.0/cabby-1.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ffeadd7cd59456a7ca1d8dc90edf964f6c69353d4a7a12bac106bb9874dce068"
     end
   end
 
